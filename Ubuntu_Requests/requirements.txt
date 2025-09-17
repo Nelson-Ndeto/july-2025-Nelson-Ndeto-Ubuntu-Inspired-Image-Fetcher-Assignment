@@ -1,0 +1,10 @@
+
+# Ubuntu Image Fetcher dependencies
+
+# HTTP requests library
+requests>=2.31.0
+
+# (Optional) Add more libraries here if you extend the project
+# e.g. Pillow>=10.0.0   # for advanced image handling
+# e.g. tqdm>=4.66.0     # for download progress bars
+
